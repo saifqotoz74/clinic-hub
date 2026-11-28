@@ -1,0 +1,8 @@
+{
+  "name": "clinic-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clinic management: patients, appointments, visit notes, billing, roles. Node + Turso.",
+  "scripts": { "start": "node server.js", "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=22" }
+}
