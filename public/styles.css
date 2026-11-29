@@ -84,3 +84,11 @@ dialog h1 { margin-bottom: 12px; }
 .row.sp h1 { margin: 0; }
 .item .actions { width: 100%; }
 @media (min-width: 761px) { .item .actions { width: auto; } }
+
+/* UX pass: 44px touch targets, list links with a 44px hit area, reduced motion respected */
+.btn { min-height: 44px; }
+.btn.sm { min-height: 44px; }
+input, select, textarea { min-height: 44px; }
+.tabs a, .nav a, .item a, td a { display: inline-flex; align-items: center; min-height: 44px; }
+input[type=checkbox], input[type=radio] { width: 24px; height: 24px; min-height: 24px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
